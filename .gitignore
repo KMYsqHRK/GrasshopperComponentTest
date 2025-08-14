@@ -1,0 +1,243 @@
+# ===========================================
+# Grasshopper Component Development
+# ===========================================
+
+# Grasshopper Assembly Files
+*.gha
+*.ghx
+*.gh
+
+# ===========================================
+# Visual Studio / .NET
+# ===========================================
+
+# Build Outputs
+bin/
+obj/
+out/
+build/
+
+# Debug Files
+*.pdb
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Visual Studio Files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# MSBuild
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ===========================================
+# .NET Core / .NET 5+
+# ===========================================
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# StyleCop
+StyleCopReport.xml
+
+# ===========================================
+# Rhino / Grasshopper Specific
+# ===========================================
+
+# Rhino Backup Files
+*.3dmbak
+*.rhl
+
+# Grasshopper Cache
+GrasshopperCache/
+
+# Grasshopper Player Files
+*.ghp
+
+# Rhino Options Files
+*.ini
+
+# ===========================================
+# Development Tools
+# ===========================================
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ===========================================
+# Testing
+# ===========================================
+
+# Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Coverage Reports
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# ===========================================
+# Package Files
+# ===========================================
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!packages/build/
+!packages/repositories.config
+
+# Paket
+.paket/paket.exe
+paket-files/
+
+# ===========================================
+# Documentation
+# ===========================================
+
+# Generated Documentation
+docs/_build/
+docs/api/
+DocProject/Help/
+DocProject/Help/Html/
+
+# ===========================================
+# Temporary Files
+# ===========================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# IDE / Editor Files
+# ===========================================
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ===========================================
+# Logs
+# ===========================================
+
+# Application Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================================
+# Environment / Config
+# ===========================================
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Personal Configuration
+config.local.json
+settings.local.json
+
+# ===========================================
+# Backup / Archive Files
+# ===========================================
+
+# Backup Files
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+
+# Archive Files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ===========================================
+# Custom Project Specific
+# ===========================================
+
+# Add your custom files here
+# Examples:
+# TestFiles/
+# SampleData/
+# PrivateNotes.md
